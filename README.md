@@ -36,22 +36,12 @@ To create the solid model from given drawing and section the solid model
 12. Adjust the section plane to examine the internal features and verify the cross-sectional geometry.
 
 13. Save the completed solid model and sectional view in Autodesk Fusion 360.
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
-
-
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
-
-
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
-
-
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
-
-
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
-
-
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
+<img width="518" height="319" alt="image" src="https://github.com/user-attachments/assets/2f827f7e-7283-46bd-bfa6-c1150021ff10" />
+<img width="615" height="469" alt="image" src="https://github.com/user-attachments/assets/7ef39e0b-5545-471f-84b1-f6af4c4c0290" />
+<img width="592" height="412" alt="image" src="https://github.com/user-attachments/assets/eefcaefe-0995-4b87-9184-7d6f40300368" />
+<img width="595" height="406" alt="image" src="https://github.com/user-attachments/assets/05638815-c385-4d73-b310-885439c437e2" />
+<img width="782" height="496" alt="image" src="https://github.com/user-attachments/assets/4830f7b4-5637-4f5e-bdb3-30a9bd4b2bd7" />
+<img width="675" height="450" alt="image" src="https://github.com/user-attachments/assets/f3806324-0786-46ed-ae77-82b9645e621e" />
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
